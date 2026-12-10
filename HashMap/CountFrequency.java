@@ -11,5 +11,9 @@ public class CountFrequency {
          map.put(arr[i], map.getOrDefault(arr[i],0)+1);
         }
         System.out.println(map);
+
+        // removing the key from the map
+        map.remove(1);
+        System.out.println(map);
     }
 }
